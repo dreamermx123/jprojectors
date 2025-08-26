@@ -1,0 +1,14 @@
+[
+  "deploy",
+  "src",
+  "src\\api",
+  "src\\api\\v1",
+  "src\\api\\v1\\models",
+  "src\\core",
+  "src\\core\\keys",
+  "src\\models",
+  "src\\services",
+  "tests",
+  "tests\\functional",
+  "tests\\functional\\__init__.py"
+]
